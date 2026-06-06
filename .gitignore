@@ -1,0 +1,48 @@
+# Credenciales — NUNCA subir al repositorio
+.env
+*.json
+serviceAccountKey.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Entorno virtual
+venvDormilonec/
+venv/
+.venv/
+
+# Variables de entorno (Tus credenciales de Firebase y Sheets)
+.env
+
+# Archivos temporales de Python y editores
+__pycache__/
+*.pyc
+.vscode/
+.pytest_cache/
